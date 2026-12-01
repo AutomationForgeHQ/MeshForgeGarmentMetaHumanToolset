@@ -7,6 +7,6 @@ public class MeshForgeGarmentMetaHumanToolset : ModuleRules
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
 
 		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "ToolsetRegistry", "MeshForgeGarmentMetaHuman" });
-		PrivateDependencyModuleNames.AddRange(new string[] { "UnrealEd" });
+		PrivateDependencyModuleNames.AddRange(new string[] { "UnrealEd", "Projects" });
 	}
 }

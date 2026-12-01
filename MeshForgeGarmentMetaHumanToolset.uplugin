@@ -1,7 +1,7 @@
 {
   "FileVersion": 3,
-  "Version": 1,
-  "VersionName": "0.1.0",
+  "Version": 2,
+  "VersionName": "0.1.1",
   "FriendlyName": "MeshForge Garment for MetaHuman Toolset",
   "Description": "Model Context Protocol tools for MeshForge Garment for MetaHuman: make one wrapped garment into a parametric outfit, fit it to characters, and put it on them.",
   "Category": "Automation Forge",

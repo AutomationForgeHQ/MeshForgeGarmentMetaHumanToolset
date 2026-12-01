@@ -1,6 +1,7 @@
 #include "MeshForgeGarmentMetaHumanToolset.h"
 
 #include "Editor.h"
+#include "Interfaces/IPluginManager.h"
 #include "Kismet/KismetSystemLibrary.h"
 #include "Modules/ModuleManager.h"
 #include "MeshForgeGarmentMetaHumanSkill.h"
@@ -119,3 +120,10 @@ private:
 };
 
 IMPLEMENT_MODULE(FMeshForgeGarmentMetaHumanToolsetModule, MeshForgeGarmentMetaHumanToolset)
+
+FString UMeshForgeGarmentMetaHumanToolset::GetToolsetVersion() const
+{
+	// UE_PLUGIN_NAME is private to this module, so the body must live here and not in the header.
+	const TSharedPtr<IPlugin> Plugin = IPluginManager::Get().FindPlugin(TEXT(UE_PLUGIN_NAME));
+	return Plugin.IsValid() ? Plugin->GetDescriptor().VersionName : FString();
+}

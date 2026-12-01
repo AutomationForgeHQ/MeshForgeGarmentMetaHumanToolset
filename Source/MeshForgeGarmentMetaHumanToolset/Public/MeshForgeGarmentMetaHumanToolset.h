@@ -20,7 +20,8 @@ class MESHFORGEGARMENTMETAHUMANTOOLSET_API UMeshForgeGarmentMetaHumanToolset : p
 
 public:
 
-	virtual FString GetToolsetVersion() const override { return TEXT("0.1.0"); }
+	/** Read from this plugin's descriptor, so the number an agent is told is the number in the package. */
+	virtual FString GetToolsetVersion() const override;
 
 	/**
 	 * Make a wrapped garment into one mesh that fits every body made with the sliders, with its outfit and wardrobe item.
