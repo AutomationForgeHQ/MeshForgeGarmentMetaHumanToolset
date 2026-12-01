@@ -1,0 +1,39 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "MeshForge Garment for MetaHuman Toolset",
+  "Description": "Model Context Protocol tools for MeshForge Garment for MetaHuman: make one wrapped garment into a parametric outfit, fit it to characters, and put it on them.",
+  "Category": "Automation Forge",
+  "CreatedBy": "Bojan Andrejek",
+  "CreatedByURL": "https://kovati.dev",
+  "DocsURL": "https://github.com/AutomationForgeHQ/MeshForgeGarmentMetaHumanToolset",
+  "MarketplaceURL": "",
+  "SupportURL": "https://kovati.dev/plugins/meshforge/",
+  "EnabledByDefault": false,
+  "EditorOnly": true,
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "MeshForgeGarmentMetaHumanToolset",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit",
+      "TargetAllowList": [
+        "Editor"
+      ]
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "MeshForgeGarmentMetaHuman",
+      "Enabled": true
+    },
+    {
+      "Name": "ToolsetRegistry",
+      "Enabled": true
+    }
+  ]
+}
